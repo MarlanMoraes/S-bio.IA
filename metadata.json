@@ -1,0 +1,6 @@
+{
+  "name": "Resumo de Livros com IA",
+  "description": "Aplicativo mobile para geração de resumos de livros, pontos principais, paralelos com a vida dos autores e lições práticas com inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
